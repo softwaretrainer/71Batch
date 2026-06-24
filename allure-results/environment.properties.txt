@@ -1,0 +1,5 @@
+Browser=Chromium
+URL=https://ctcorphyd.com/SureshIT/login.php
+Environment=QA
+Tester=Suresh
+OS=Windows 11
